@@ -1,6 +1,7 @@
 # Snake
 
 A classic Snake game built with plain HTML, CSS, and JavaScript on the `<canvas>` element, in a pink and green theme.
+live link -  https://kashmita-dot.github.io/snake-game/
 
 ## Features
 - Canvas rendering with a `requestAnimationFrame` game loop
